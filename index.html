@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#173f35">
+<title>منصة مبادرة جسور</title>
+<style>
+:root{--green:#173f35;--green2:#245847;--cream:#f7f3e9;--gold:#c6a66a;--ink:#26352f;--muted:#6f7b72;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.8}
+header{background:var(--green);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px}.mark{width:44px;height:44px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:24px}
+nav{display:flex;gap:8px;flex-wrap:wrap}nav a{color:white;text-decoration:none;padding:8px 12px;border-radius:20px;font-size:14px}nav a:hover,nav a:focus{background:#ffffff20}
+.hero{padding:76px 7%;background:linear-gradient(120deg,#173f35,#285b47);color:white;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:300px;height:300px;border:1px solid #c6a66a66;border-radius:50%;left:-80px;top:-100px;box-shadow:0 0 0 28px #c6a66a12,0 0 0 58px #c6a66a0c}
+.hero small{color:#e2c992;letter-spacing:2px}.hero h1{font-size:clamp(32px,6vw,56px);line-height:1.3;margin:12px 0}.hero p{max-width:650px;color:#e7eee9;font-size:18px}.cta{display:inline-block;margin-top:18px;background:var(--gold);color:#183d32;text-decoration:none;padding:11px 24px;border-radius:28px;font-weight:bold}
+main{max-width:1100px;margin:auto;padding:48px 6%}.intro{text-align:center;max-width:700px;margin:0 auto 32px}.intro h2{color:var(--green);font-size:30px;margin-bottom:8px}.intro p{color:var(--muted);margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.card{background:white;border:1px solid #e8e1d3;border-radius:18px;padding:22px;box-shadow:0 8px 24px #193e3210}.card .num{color:var(--gold);font-size:25px;font-weight:bold}.card h3{color:var(--green);margin:4px 0 8px}.card p{color:var(--muted);margin:0}
+section{scroll-margin-top:24px}.section{margin:56px 0}.section-title{color:var(--green);font-size:28px;margin:0 0 16px}.banner{background:#eee7d8;border-right:4px solid var(--gold);padding:20px 24px;border-radius:12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:22px}.stat{background:var(--green);color:white;border-radius:16px;padding:20px;text-align:center}.stat strong{display:block;color:#e5c98f;font-size:30px}
+footer{background:#102e27;color:#e8eee9;text-align:center;padding:26px 6%;font-size:13px}
+@media(max-width:600px){header{align-items:flex-start}.hero{padding:54px 6%}nav{width:100%}nav a{padding:6px 8px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">ج</span><span>منصة مبادرة جسور</span></div>
+  <nav aria-label="القائمة الرئيسية">
+    <a href="#home">الرئيسية</a><a href="#initiatives">المبادرات</a><a href="#volunteer">العمل التطوعي</a><a href="#evidence">الشواهد</a><a href="#impact">قياس الأثر</a>
+  </nav>
+</header>
+<section class="hero" id="home">
+  <small>مبادرة جسور</small>
+  <h1>معًا نصنع أثرًا<br>يمتد إلى المستقبل</h1>
+  <p>منصة تجمع المبادرات والعمل التطوعي والشواهد، وتُبرز أثر المشاركة المجتمعية بخطوات واضحة وملهمة.</p>
+  <a class="cta" href="#initiatives">اكتشف المبادرات</a>
+</section>
+<main>
+  <div class="intro">
+    <h2>أهلًا بكم في جسور</h2>
+    <p>مساحة للتواصل والمشاركة وصناعة أثر إيجابي ومستدام.</p>
+  </div>
+  <section class="section" id="initiatives">
+    <h2 class="section-title">المبادرات</h2>
+    <div class="grid">
+      <article class="card"><div class="num">01</div><h3>مبادرات مجتمعية</h3><p>أفكار ومشاريع تسهم في خدمة المجتمع وتعزيز التعاون.</p></article>
+      <article class="card"><div class="num">02</div><h3>مبادرات تعليمية</h3><p>أنشطة تثري المعرفة وتدعم التعلم وتبادل الخبرات.</p></article>
+      <article class="card"><div class="num">03</div><h3>مبادرات بيئية</h3><p>ممارسات إيجابية للمحافظة على البيئة وتنمية الوعي.</p></article>
+    </div>
+  </section>
+  <section class="section" id="volunteer">
+    <h2 class="section-title">العمل التطوعي</h2>
+    <div class="banner">التطوع فرصة للعطاء واكتساب الخبرة والعمل بروح الفريق. ستُعرض هنا الفرص التطوعية ومواعيدها وآلية المشاركة بعد ربط المنصة بقاعدة البيانات.</div>
+  </section>
+  <section class="section" id="evidence">
+    <h2 class="section-title">الشواهد</h2>
+    <div class="banner">مساحة لعرض الصور والتقارير والوثائق التي توثق تنفيذ المبادرات، بعد إضافة ملفات الشواهد من لوحة الإدارة الآمنة.</div>
+  </section>
+  <section class="section" id="impact">
+    <h2 class="section-title">قياس الأثر</h2>
+    <div class="grid">
+      <article class="card"><h3>المخرجات</h3><p>عرض نتائج الأنشطة والمبادرات المنفذة.</p></article>
+      <article class="card"><h3>المستفيدون</h3><p>توثيق أعداد المستفيدين ونطاق الوصول.</p></article>
+      <article class="card"><h3>الأثر</h3><p>متابعة التغير الإيجابي الناتج عن المبادرات.</p></article>
+    </div>
+    <div class="stats"><div class="stat"><strong>—</strong>عدد المبادرات</div><div class="stat"><strong>—</strong>المتطوعون</div><div class="stat"><strong>—</strong>المستفيدون</div></div>
+  </section>
+</main>
+<footer>منصة مبادرة جسور · معًا نحو أثر مستدام</footer>
+</body>
+</html>
